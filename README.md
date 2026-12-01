@@ -12,7 +12,7 @@
 - 🎓 Cursando **Tecnologia da Informação - UFRN**
 - 🛠️ Atualmente focado em projetos envolvendo **Python, Back-End, Banco de Dados, IA & Machine Learning e Engenharia de Testes**
 - 💻 Gosto de explorar sistemas, automação e arquitetura de software
-- 📬 Como me encontrar: `brenoigor_100@hotmail.com` | [LinkedIn](https://www.linkedin.com/in/breno-igor-a02875452/)
+- 📬 Como me encontrar: `brenoigor_100@hotmail.com`
 
 ---
 

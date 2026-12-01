@@ -12,7 +12,7 @@
 - 🎓 Cursando **Tecnologia da Informação - UFRN**
 - 🛠️ Atualmente focado em projetos envolvendo **Python, APIs REST, Banco de Dados, IA & Machine Learning e Engenharia de Testes**
 - 💻 Gosto de explorar sistemas, automação e arquitetura de software
-- 📬 Como me encontrar: `brenoigor_100@hotmail.com`
+- 📬 Como me encontrar: `brenoigor_100@hotmail.com` | [LinkedIn](https://www.linkedin.com/in/breno-igor-a02875452/)
 
 ---
 
@@ -30,4 +30,15 @@
   <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" alt="Cypress" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</div>
+
+---
+
+<!-- Contato -->
+## 🌐 Conecte-se comigo
+
+<div align="left">
+  <a href="https://www.linkedin.com/in/breno-igor-a02875452/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </div>

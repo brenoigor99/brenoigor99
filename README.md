@@ -10,7 +10,7 @@
 ## 🚀 Sobre mim
 
 - 🎓 Cursando **Tecnologia da Informação - UFRN**
-- 🛠️ Atualmente focado em projetos envolvendo **Python, Back-End, Banco de Dados, IA & Machine Learning**
+- 🛠️ Atualmente focado em projetos envolvendo **Python, Full-stack, Banco de Dados, IA & Machine Learning**
 - 💻 Gosto de explorar sistemas, automação e arquitetura de software
 - 📬 Como me encontrar: `brenoigor_100@hotmail.com`
 

@@ -1,12 +1,28 @@
 <div align="center">
   <h1>Breno Igor</h1>
-  <p>Estudante de Tecnologia da Informação na UFRN, com foco em full-stack e bancos de dados.<br />Busco estágio e projetos de P&amp;D.</p>
+  <p>Estudante de Tecnologia da Informação na UFRN, com foco em desenvolvimento full-stack e bancos de dados. Busco estágio e projetos de P&amp;D.</p>
+</div>
 
-  <a href="https://www.linkedin.com/in/breno-igor-a02875452/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <br /><br />
+## Sobre mim
 
+- 🎓 Bacharelado em Tecnologia da Informação, UFRN
+- 🛠️ Construindo projetos full-stack com TypeScript, Node.js, React e PostgreSQL
+- 📚 Aprendendo testes automatizados e segurança de APIs
+- 🔎 Interesse em Python, IA e P&D
+
+## Projeto em destaque
+
+### [SavePoint](https://github.com/brenoigor99/plataforma-savepoint)
+Plataforma de distribuição de jogos inspirada na Steam, com catálogo, compra com transação, biblioteca, avaliações e conquistas.
+
+- **Banco:** modelagem em PostgreSQL com views e triggers
+- **API:** Node.js, Express e TypeScript, com JWT, bcrypt e Zod
+- **Qualidade:** testes de integração automatizados e ambiente com Docker
+- **Front-end:** React, Tailwind e React Router (em andamento)
+
+## Tecnologias
+
+<p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
@@ -19,21 +35,10 @@
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-</div>
+</p>
 
-<br />
+## Contato
 
-<table>
-  <tr>
-    <td valign="top" width="40%">
-      <h3>🚀 Sobre mim</h3>
-      <ul>
-        <li>🎓 Bacharelado em TI, UFRN</li>
-        <li>🛠️ Projetos full-stack com TypeScript, Node.js, React e PostgreSQL</li>
-        <li>📚 Aprendendo testes automatizados e segurança de APIs</li>
-        <li>🔎 Interesse em Python, IA e P&amp;D</li>
-      </ul>
-    </td>
-    <td valign="top" width="60%">
-      <h3>📌 Projeto em destaque: <a href="https://github.com/brenoigor99/plataforma-savepoint">SavePoint</a></h3>
-      <p>Plataforma de distribuição de jogos inspirada na
+<a href="https://www.linkedin.com/in/breno-igor-a02875452/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>

@@ -20,8 +20,6 @@ Plataforma de distribuição de jogos inspirada na Steam, com catálogo, compra 
 - **Qualidade:** testes de integração automatizados e ambiente com Docker
 - **Front-end:** React, Tailwind e React Router (em andamento)
 
-➡️ Veja o [README do projeto](https://github.com/brenoigor99/plataforma-savepoint) para endpoints, decisões arquiteturais e como rodar localmente.
-
 **Atualmente trabalhando em:** front-end do SavePoint e testes de integração dos fluxos de compra e biblioteca.
 
 ## Tecnologias

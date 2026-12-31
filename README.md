@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Breno Igor</h1>
-  <p>TI na UFRN · Full-stack & Bancos de Dados</p>
+  <p>TI · Full-stack & Bancos de Dados</p>
 </div
 
 ## Sobre mim

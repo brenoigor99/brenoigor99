@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Breno Igor</h1>
-  <p>Estudante de Tecnologia da Informação na UFRN, com foco em desenvolvimento full-stack e bancos de dados. Busco estágio e projetos de P&amp;D.</p>
-</div>
+  <p>TI na UFRN · Full-stack & Bancos de Dados</p>
+</div
 
 ## Sobre mim
 

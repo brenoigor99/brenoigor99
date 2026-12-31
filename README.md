@@ -3,6 +3,7 @@
   <p>TI · Full-stack & Bancos de Dados</p>
 </div
 
+
 ## Sobre mim
 
 - 🎓 Bacharelado em Tecnologia da Informação, UFRN

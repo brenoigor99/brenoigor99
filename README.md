@@ -9,7 +9,7 @@
 - 🎓 Bacharelado em Tecnologia da Informação, UFRN
 - 🛠️ Construindo projetos full-stack com TypeScript, Node.js, React e PostgreSQL
 - 📚 Aprendendo testes automatizados e segurança de APIs
-- 🔎 Interesse em Python, IA e Dados
+- 🔎 Interesse em Full-stack, IA e Dados
 
 ## Projeto em destaque
 
